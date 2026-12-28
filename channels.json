@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-27T19:16:17.654078+00:00",
+  "last_updated": "2026-12-28T00:22:17.609456+00:00",
   "fixed_total": 14,
   "fixed_working": 6,
-  "dynamic_total": 6,
-  "dynamic_working": 6,
+  "dynamic_total": 12,
+  "dynamic_working": 12,
   "fixed_channels": [
     {
       "canonical": "Star Jalsha",
@@ -21,9 +21,9 @@
         {
           "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8",
           "tier": "SILVER",
-          "score": 93.07,
-          "ttfb_ms": 354.24,
-          "speed_kbps": 1.34,
+          "score": 87.0,
+          "ttfb_ms": 366.88,
+          "speed_kbps": 1.29,
           "is_primary": true
         }
       ]
@@ -58,9 +58,9 @@
         {
           "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8",
           "tier": "SILVER",
-          "score": 120.65,
-          "ttfb_ms": 91.1,
-          "speed_kbps": 3.34,
+          "score": 122.75,
+          "ttfb_ms": 68.29,
+          "speed_kbps": 4.46,
           "is_primary": true
         }
       ]
@@ -109,9 +109,9 @@
         {
           "url": "https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8?token=26849003e1fe1bed0b0c40f6d3be853eb9a2b4f7-6a6a5971089a426fc1829aad7d929e8a-1784095967-1784095067&remote=no_check_ip",
           "tier": "GOLD",
-          "score": 71.68,
-          "ttfb_ms": 1062.12,
-          "speed_kbps": 0.5,
+          "score": 69.87,
+          "ttfb_ms": 1088.37,
+          "speed_kbps": 0.49,
           "is_primary": true
         }
       ]
@@ -173,19 +173,19 @@
       "stream_count": 2,
       "streams": [
         {
-          "url": "http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/130714.ts",
+          "url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts",
           "tier": "GOLD",
-          "score": 53.8,
-          "ttfb_ms": 1486.14,
-          "speed_kbps": 2.57,
+          "score": 88.2,
+          "ttfb_ms": 1050.27,
+          "speed_kbps": 3.64,
           "is_primary": true
         },
         {
-          "url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts",
+          "url": "http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/130714.ts",
           "tier": "GOLD",
-          "score": 52.49,
-          "ttfb_ms": 1531.99,
-          "speed_kbps": 2.5,
+          "score": 83.94,
+          "ttfb_ms": 1101.44,
+          "speed_kbps": 3.47,
           "is_primary": false
         }
       ]
@@ -205,27 +205,27 @@
       "stream_count": 3,
       "streams": [
         {
-          "url": "http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8",
+          "url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8",
           "tier": "GOLD",
-          "score": 106.43,
-          "ttfb_ms": 145.59,
+          "score": 89.32,
+          "ttfb_ms": 327.58,
           "speed_kbps": 1.23,
           "is_primary": true
         },
         {
-          "url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8",
+          "url": "http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8",
           "tier": "GOLD",
-          "score": 86.86,
-          "ttfb_ms": 419.31,
-          "speed_kbps": 0.96,
+          "score": 84.66,
+          "ttfb_ms": 344.08,
+          "speed_kbps": 0.52,
           "is_primary": false
         },
         {
           "url": "http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8",
           "tier": "GOLD",
-          "score": 85.53,
-          "ttfb_ms": 438.19,
-          "speed_kbps": 0.95,
+          "score": 83.89,
+          "ttfb_ms": 395.49,
+          "speed_kbps": 1.05,
           "is_primary": false
         }
       ]
@@ -263,9 +263,9 @@
         {
           "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2260",
           "tier": "SILVER",
-          "score": 94.19,
-          "ttfb_ms": 475.01,
-          "speed_kbps": 3.17,
+          "score": 103.91,
+          "ttfb_ms": 384.9,
+          "speed_kbps": 3.91,
           "is_primary": true
         }
       ]
@@ -287,6 +287,44 @@
   ],
   "dynamic_channels": [
     {
+      "canonical": "BBC World News",
+      "display_name": "BBC World News",
+      "logo_url": "",
+      "category": "news",
+      "language": [
+        "English"
+      ],
+      "tier": "DYNAMIC",
+      "status": "online",
+      "stream_count": 3,
+      "streams": [
+        {
+          "url": "http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8",
+          "tier": "DYNAMIC",
+          "score": 102.66,
+          "ttfb_ms": 134.36,
+          "speed_kbps": 1.32,
+          "is_primary": true
+        },
+        {
+          "url": "https://vs-cmaf-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/hevc_iptv_mse_v0.mpd",
+          "tier": "DYNAMIC",
+          "score": 85.52,
+          "ttfb_ms": 598.3,
+          "speed_kbps": 4.08,
+          "is_primary": false
+        },
+        {
+          "url": "https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8",
+          "tier": "DYNAMIC",
+          "score": 61.27,
+          "ttfb_ms": 700.48,
+          "speed_kbps": 0.59,
+          "is_primary": false
+        }
+      ]
+    },
+    {
       "canonical": "Bangla TV",
       "display_name": "Bangla TV",
       "logo_url": "",
@@ -301,16 +339,16 @@
         {
           "url": "https://cdn.pishow.tv/ott/live/1499/master.m3u8",
           "tier": "DYNAMIC",
-          "score": 89.51,
-          "ttfb_ms": 936.26,
-          "speed_kbps": 0.39,
+          "score": 79.38,
+          "ttfb_ms": 445.2,
+          "speed_kbps": 0.81,
           "is_primary": true
         },
         {
           "url": "http://103.190.133.68:1935/news21live/live/playlist.m3u8",
           "tier": "DYNAMIC",
-          "score": 82.16,
-          "ttfb_ms": 1027.48,
+          "score": 33.13,
+          "ttfb_ms": 1087.52,
           "speed_kbps": 0.13,
           "is_primary": false
         }
@@ -331,9 +369,9 @@
         {
           "url": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8",
           "tier": "DYNAMIC",
-          "score": 112.3,
-          "ttfb_ms": 604.78,
-          "speed_kbps": 0.52,
+          "score": 101.63,
+          "ttfb_ms": 614.1,
+          "speed_kbps": 0.51,
           "is_primary": true
         }
       ]
@@ -348,23 +386,59 @@
       ],
       "tier": "DYNAMIC",
       "status": "online",
-      "stream_count": 2,
+      "stream_count": 1,
       "streams": [
-        {
-          "url": "http://176.65.153.40:6002/play/a013/index.m3u8",
-          "tier": "DYNAMIC",
-          "score": 77.98,
-          "ttfb_ms": 499.8,
-          "speed_kbps": 0.26,
-          "is_primary": true
-        },
         {
           "url": "https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8",
           "tier": "DYNAMIC",
-          "score": 30.92,
-          "ttfb_ms": 1205.04,
-          "speed_kbps": 0.25,
-          "is_primary": false
+          "score": 34.33,
+          "ttfb_ms": 1154.59,
+          "speed_kbps": 0.26,
+          "is_primary": true
+        }
+      ]
+    },
+    {
+      "canonical": "Channel 9",
+      "display_name": "Channel 9",
+      "logo_url": "",
+      "category": "entertainment",
+      "language": [
+        "Bengali"
+      ],
+      "tier": "DYNAMIC",
+      "status": "online",
+      "stream_count": 1,
+      "streams": [
+        {
+          "url": "https://cdn3.wowza.com/5/djRwZmQvTEJidmZD/cityftmyers/G2083_002/playlist.m3u8",
+          "tier": "DYNAMIC",
+          "score": 35.94,
+          "ttfb_ms": 1044.68,
+          "speed_kbps": 0.12,
+          "is_primary": true
+        }
+      ]
+    },
+    {
+      "canonical": "Channel i",
+      "display_name": "Channel i",
+      "logo_url": "",
+      "category": "news",
+      "language": [
+        "Bengali"
+      ],
+      "tier": "DYNAMIC",
+      "status": "online",
+      "stream_count": 1,
+      "streams": [
+        {
+          "url": "https://cdn.pishow.tv/ott/live/1385/master.m3u8",
+          "tier": "DYNAMIC",
+          "score": 39.7,
+          "ttfb_ms": 1006.44,
+          "speed_kbps": 0.36,
+          "is_primary": true
         }
       ]
     },
@@ -381,27 +455,57 @@
       "stream_count": 3,
       "streams": [
         {
-          "url": "http://88.212.7.14/live/disney_channel_hun/index.m3u8",
+          "url": "http://45.166.93.156:9999/play/a0f3/index.m3u8",
           "tier": "DYNAMIC",
-          "score": 97.29,
-          "ttfb_ms": 295.7,
-          "speed_kbps": 1.4,
+          "score": 94.26,
+          "ttfb_ms": 271.97,
+          "speed_kbps": 0.48,
           "is_primary": true
         },
         {
-          "url": "http://88.212.15.50/live/test_disney/playlist.m3u8",
+          "url": "http://138.121.15.230:9002/DISNEY-CHANNEL/index.m3u8",
           "tier": "DYNAMIC",
-          "score": 96.54,
-          "ttfb_ms": 304.39,
-          "speed_kbps": 1.37,
+          "score": 92.41,
+          "ttfb_ms": 305.3,
+          "speed_kbps": 0.55,
           "is_primary": false
         },
         {
-          "url": "http://87.120.179.187:8000/play/a010",
+          "url": "http://181.78.8.199:8000/play/a0dn/index.m3u8",
           "tier": "DYNAMIC",
-          "score": 13.69,
-          "ttfb_ms": 1889.05,
-          "speed_kbps": 0.74,
+          "score": 10.88,
+          "ttfb_ms": 1493.34,
+          "speed_kbps": 0.09,
+          "is_primary": false
+        }
+      ]
+    },
+    {
+      "canonical": "Gazi TV",
+      "display_name": "Gazi TV",
+      "logo_url": "",
+      "category": "sports",
+      "language": [
+        "Bengali"
+      ],
+      "tier": "DYNAMIC",
+      "status": "online",
+      "stream_count": 2,
+      "streams": [
+        {
+          "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8",
+          "tier": "DYNAMIC",
+          "score": 122.01,
+          "ttfb_ms": 414.06,
+          "speed_kbps": 1.92,
+          "is_primary": true
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/bloombergtv/index.m3u8?e=1784102539&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=f3fc3aaf7592e99b0e130d2c47373099",
+          "tier": "DYNAMIC",
+          "score": 76.26,
+          "ttfb_ms": 976.63,
+          "speed_kbps": 0.27,
           "is_primary": false
         }
       ]
@@ -416,15 +520,91 @@
       ],
       "tier": "DYNAMIC",
       "status": "online",
-      "stream_count": 1,
+      "stream_count": 2,
       "streams": [
         {
-          "url": "https://cdn.pishow.tv/ott/live/1473/master.m3u8",
+          "url": "http://185.227.34.179:8080/hbo-2-hd/index.m3u8",
           "tier": "DYNAMIC",
-          "score": 49.36,
-          "ttfb_ms": 938.53,
-          "speed_kbps": 0.38,
+          "score": 92.63,
+          "ttfb_ms": 327.27,
+          "speed_kbps": 1.89,
           "is_primary": true
+        },
+        {
+          "url": "http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8",
+          "tier": "DYNAMIC",
+          "score": 83.95,
+          "ttfb_ms": 394.78,
+          "speed_kbps": 1.05,
+          "is_primary": false
+        }
+      ]
+    },
+    {
+      "canonical": "My TV",
+      "display_name": "My TV",
+      "logo_url": "",
+      "category": "entertainment",
+      "language": [
+        "Bengali"
+      ],
+      "tier": "DYNAMIC",
+      "status": "online",
+      "stream_count": 2,
+      "streams": [
+        {
+          "url": "https://atomic.streamnet.ro/academia.m3u8",
+          "tier": "DYNAMIC",
+          "score": 41.86,
+          "ttfb_ms": 979.47,
+          "speed_kbps": 0.43,
+          "is_primary": true
+        },
+        {
+          "url": "https://api-tv.ipnet.ua/api/v1/manifest/2118742632.m3u8",
+          "tier": "DYNAMIC",
+          "score": 15.27,
+          "ttfb_ms": 1361.62,
+          "speed_kbps": 0.21,
+          "is_primary": false
+        }
+      ]
+    },
+    {
+      "canonical": "National Geographic",
+      "display_name": "National Geographic",
+      "logo_url": "",
+      "category": "movies",
+      "language": [
+        "English"
+      ],
+      "tier": "DYNAMIC",
+      "status": "online",
+      "stream_count": 3,
+      "streams": [
+        {
+          "url": "http://88.212.15.50/live/test_ngc/playlist.m3u8",
+          "tier": "DYNAMIC",
+          "score": 93.72,
+          "ttfb_ms": 280.4,
+          "speed_kbps": 1.48,
+          "is_primary": true
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/natgeo/index.m3u8?e=1784102611&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=be23b688e0d8482e77b3a038a220a900",
+          "tier": "DYNAMIC",
+          "score": 76.37,
+          "ttfb_ms": 975.15,
+          "speed_kbps": 0.28,
+          "is_primary": false
+        },
+        {
+          "url": "http://213.91.179.28:8000/play/a0ct",
+          "tier": "DYNAMIC",
+          "score": 50.56,
+          "ttfb_ms": 1091.41,
+          "speed_kbps": 3.66,
+          "is_primary": false
         }
       ]
     },
@@ -444,9 +624,9 @@
         {
           "url": "https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8",
           "tier": "DYNAMIC",
-          "score": 24.77,
-          "ttfb_ms": 1296.99,
-          "speed_kbps": 0.25,
+          "score": 6.04,
+          "ttfb_ms": 1534.02,
+          "speed_kbps": 0.21,
           "is_primary": true
         }
       ]
